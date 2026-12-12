@@ -30,4 +30,4 @@ PHP · Laravel · Filament · Tailwind CSS · JavaScript · SQLite e MySQL · Ho
 
 ### Fale com a gente
 
-[natalcode.com.br](https://natalcode.com.br) · [contato@natalcode.com.br](mailto:contato@natalcode.com.br) · [LinkedIn](https://www.linkedin.com/company/natalcode/) · [Instagram](https://www.instagram.com/natalcodern/)
+[natalcode.com.br](https://natalcode.com.br) · [contato@natalcode.com.br](mailto:contato@natalcode.com.br) · [LinkedIn](https://www.linkedin.com/company/natalcodern/) · [Instagram](https://www.instagram.com/natalcodern/)
